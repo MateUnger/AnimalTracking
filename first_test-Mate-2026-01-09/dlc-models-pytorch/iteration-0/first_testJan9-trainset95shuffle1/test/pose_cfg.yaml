@@ -1,0 +1,14 @@
+dataset: C:\Users\unger\Work\Motion sensing\Code\DLC\first_test-Mate-2026-01-09
+dataset_type: multi-animal-imgaug
+num_joints: 3
+all_joints:
+- - 0
+- - 1
+- - 2
+all_joints_names:
+- nose
+- left_ear_center
+- right_ear_center
+net_type: resnet_50
+global_scale: 1
+scoremap_dir: test

@@ -1,0 +1,7 @@
+dont fuck around with separate packages, just use the config yaml to create conda env!!!!!!!!!!
+
+
+probably wont need the following
+if theres "no module named torch 6" --> timm==0.6.13
+intall pytorch via pip, conda doesnt work
+create conda env via forge, basic channel wont do it
